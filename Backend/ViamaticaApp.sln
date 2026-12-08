@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{340C83D7-D92F-4B5F-8BEF-EA97B4FD63E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ViamaticaApp.Api", "src\ViamaticaApp.Api\ViamaticaApp.Api.csproj", "{BD72E379-6637-445D-982A-E203956AC7EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD72E379-6637-445D-982A-E203956AC7EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD72E379-6637-445D-982A-E203956AC7EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD72E379-6637-445D-982A-E203956AC7EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD72E379-6637-445D-982A-E203956AC7EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BD72E379-6637-445D-982A-E203956AC7EA} = {340C83D7-D92F-4B5F-8BEF-EA97B4FD63E5}
+	EndGlobalSection
+EndGlobal
