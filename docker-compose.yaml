@@ -1,0 +1,24 @@
+services:
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: viamatica-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Changethistestpass0!"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqldata:/var/opt/mssql
+
+  adminer:
+    image: adminer
+    container_name: viamatica-adminer
+    depends_on:
+      - sqlserver
+    restart: always
+    ports:
+      - "8080:8080"
+
+volumes:
+  sqldata:
