@@ -2,10 +2,11 @@ using System.Linq.Expressions;
 using Microsoft.EntityFrameworkCore;
 using ViamaticaApp.Api.Domain.Common;
 using ViamaticaApp.Api.Domain.Entities;
+using ViamaticaApp.Api.Application.Interfaces;
 
 namespace ViamaticaApp.Api.Infrastructure.Data;
 
-public class ViamaticaDbContext : DbContext
+public class ViamaticaDbContext : DbContext, IApplicationDbContext
 {
     private const string NotDeleted = "[IsDeleted] = 0";
 
